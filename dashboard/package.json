@@ -1,0 +1,30 @@
+{
+  "name": "kyma-manager-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BTP Kyma Manager Dashboard — React frontend + Fastify backend",
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev":             "concurrently -n backend,frontend -c cyan,magenta \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "dev:backend":     "npm run dev -w backend",
+    "dev:frontend":    "npm run dev -w frontend",
+    "build":           "npm run build -w backend && npm run build -w frontend",
+    "install:all":     "npm install && npm install -w backend && npm install -w frontend",
+
+    "docker:build":    "docker build -t kyma-manager/backend:latest ./backend && docker build -t kyma-manager/frontend:latest ./frontend",
+    "docker:push":     "docker push kyma-manager/backend:latest && docker push kyma-manager/frontend:latest",
+    "docker:up":       "docker compose up -d",
+    "docker:down":     "docker compose down",
+    "docker:logs":     "docker compose logs -f",
+    "docker:restart":  "docker compose restart",
+
+    "deploy":          "helm upgrade --install kyma-dashboard ./helm -n kyma-dashboard",
+    "deploy:dry":      "helm upgrade --install kyma-dashboard ./helm --dry-run --debug -n kyma-dashboard",
+    "undeploy":        "helm uninstall kyma-dashboard -n kyma-dashboard",
+    "helm:lint":       "helm lint ./helm",
+    "helm:template":   "helm template kyma-dashboard ./helm"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

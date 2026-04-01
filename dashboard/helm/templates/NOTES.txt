@@ -1,0 +1,56 @@
+Thank you for installing {{ .Chart.Name }} v{{ .Chart.Version }}!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Kyma BTP Dashboard — Deployment Summary
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Release   : {{ .Release.Name }}
+Namespace : {{ .Values.namespace }}
+
+┌──────────────────────────────────────────────────────┐
+│  PODS                                                │
+└──────────────────────────────────────────────────────┘
+  kubectl get pods -n {{ .Values.namespace }}
+
+┌──────────────────────────────────────────────────────┐
+│  ACCESS URL                                          │
+└──────────────────────────────────────────────────────┘
+{{- if .Values.apiRule.enabled }}
+  Kyma APIRule:
+  https://{{ .Values.apiRule.host }}.<YOUR_CLUSTER_DOMAIN>
+
+  Get the full host:
+  kubectl get apirule {{ include "kyma-dashboard.fullname" . }} \
+    -n {{ .Values.namespace }} -o jsonpath='{.spec.host}' && echo
+{{- else if .Values.ingress.enabled }}
+  Ingress: https://{{ .Values.ingress.host }}
+{{- else }}
+  Port-forward (local testing):
+  kubectl port-forward svc/{{ include "kyma-dashboard.fullname" . }}-frontend \
+    8080:80 -n {{ .Values.namespace }}
+  → http://localhost:8080
+{{- end }}
+
+┌──────────────────────────────────────────────────────┐
+│  KUBECONFIG SECRET                                   │
+└──────────────────────────────────────────────────────┘
+{{- if .Values.kubeconfig.secretName }}
+  Using existing secret: {{ .Values.kubeconfig.secretName }}
+{{- else }}
+  Secret created: {{ include "kyma-dashboard.kubeconfigSecretName" . }}
+{{- end }}
+
+┌──────────────────────────────────────────────────────┐
+│  UPGRADE                                             │
+└──────────────────────────────────────────────────────┘
+  helm upgrade {{ .Release.Name }} <chart> -n {{ .Values.namespace }} \
+    --set backend.image.tag=<new-tag> \
+    --set frontend.image.tag=<new-tag>
+
+┌──────────────────────────────────────────────────────┐
+│  LOGS                                                │
+└──────────────────────────────────────────────────────┘
+  kubectl logs -l app.kubernetes.io/component=backend \
+    -n {{ .Values.namespace }} -f
+  kubectl logs -l app.kubernetes.io/component=frontend \
+    -n {{ .Values.namespace }} -f

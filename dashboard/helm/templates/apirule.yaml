@@ -1,0 +1,26 @@
+{{- if .Values.apiRule.enabled -}}
+apiVersion: gateway.kyma-project.io/v2
+kind: APIRule
+metadata:
+  name: {{ include "kyma-dashboard.fullname" . }}
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "kyma-dashboard.labels" . | nindent 4 }}
+spec:
+  gateway: {{ .Values.apiRule.gateway }}
+  hosts:
+    - {{ .Values.apiRule.host }}
+  rules:
+    - methods: ["GET", "POST", "PUT", "DELETE", "PATCH"]
+      noAuth: {{ .Values.apiRule.noAuth }}
+      path: /api/{**}
+      service:
+        name: {{ include "kyma-dashboard.fullname" . }}-backend
+        port: {{ .Values.backend.service.port }}
+    - methods: ["GET", "POST", "PUT", "DELETE", "PATCH"]
+      noAuth: {{ .Values.apiRule.noAuth }}
+      path: /{**}
+      service:
+        name: {{ include "kyma-dashboard.fullname" . }}-frontend
+        port: {{ .Values.frontend.service.port }}
+{{- end -}}

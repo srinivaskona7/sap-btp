@@ -1,0 +1,183 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Git Poller CronJob — checks for new commits every 5 minutes.
+# If the HEAD SHA changed, it creates Kaniko build Jobs for backend + frontend.
+# ─────────────────────────────────────────────────────────────────────────────
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: git-poller
+  namespace: ci-system
+spec:
+  schedule: "*/5 * * * *"          # every 5 minutes
+  concurrencyPolicy: Forbid         # skip if previous run still active
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      activeDeadlineSeconds: 120
+      template:
+        spec:
+          serviceAccountName: ci-builder
+          restartPolicy: Never
+          containers:
+            - name: poller
+              image: bitnami/kubectl:latest
+              envFrom:
+                - configMapRef:
+                    name: build-config
+              command: ["/bin/bash", "-c"]
+              args:
+                - |
+                  set -euo pipefail
+
+                  echo "==> Checking latest commit on ${GIT_BRANCH} of ${GIT_REPO}"
+                  LATEST_SHA=$(wget -qO- \
+                    "https://api.github.com/repos/${GIT_REPO#https://github.com/}/commits/${GIT_BRANCH}" \
+                    2>/dev/null | grep -m1 '"sha"' | cut -d'"' -f4 | head -c 12 || echo "unknown")
+
+                  # Fallback: use git ls-remote if GitHub API fails
+                  if [ "$LATEST_SHA" = "unknown" ]; then
+                    LATEST_SHA=$(git ls-remote "${GIT_REPO}" "refs/heads/${GIT_BRANCH}" 2>/dev/null \
+                      | awk '{print $1}' | head -c 12 || echo "unknown")
+                  fi
+
+                  LAST_SHA=$(kubectl get configmap build-config -n ci-system \
+                    -o jsonpath='{.data.last-built-sha}')
+
+                  echo "Latest SHA : ${LATEST_SHA}"
+                  echo "Last built : ${LAST_SHA}"
+
+                  if [ "${LATEST_SHA}" = "${LAST_SHA}" ]; then
+                    echo "==> No changes. Skipping build."
+                    exit 0
+                  fi
+
+                  echo "==> New commit detected! Triggering builds..."
+                  TIMESTAMP=$(date +%Y%m%d-%H%M%S)
+                  SAFE_SHA=$(echo "${LATEST_SHA}" | tr -cd 'a-z0-9' | head -c 12)
+
+                  # ── Delete old jobs if still around ──────────────────────
+                  kubectl delete job "build-backend-${LAST_SHA}" -n ci-system --ignore-not-found
+                  kubectl delete job "build-frontend-${LAST_SHA}" -n ci-system --ignore-not-found
+
+                  # ── Create backend build job ──────────────────────────────
+                  cat <<EOF | kubectl apply -f -
+                  apiVersion: batch/v1
+                  kind: Job
+                  metadata:
+                    name: build-backend-${SAFE_SHA}
+                    namespace: ci-system
+                    labels:
+                      app: kaniko-build
+                      component: backend
+                      sha: "${SAFE_SHA}"
+                  spec:
+                    backoffLimit: 1
+                    activeDeadlineSeconds: 1800
+                    template:
+                      spec:
+                        restartPolicy: Never
+                        initContainers:
+                          - name: git-clone
+                            image: alpine/git:latest
+                            command:
+                              - sh
+                              - -c
+                              - |
+                                git clone --depth=1 --branch ${GIT_BRANCH} ${GIT_REPO} /workspace
+                                echo "Cloned SHA: \$(git -C /workspace rev-parse HEAD | head -c 12)"
+                            volumeMounts:
+                              - name: workspace
+                                mountPath: /workspace
+                        containers:
+                          - name: kaniko
+                            image: gcr.io/kaniko-project/executor:latest
+                            args:
+                              - --context=/workspace/${BACKEND_CONTEXT}
+                              - --dockerfile=/workspace/${BACKEND_DOCKERFILE}
+                              - --destination=${BACKEND_IMAGE}:latest
+                              - --destination=${BACKEND_IMAGE}:${SAFE_SHA}
+                              - --cache=true
+                              - --cache-ttl=24h
+                              - --compressed-caching=false
+                              - --snapshot-mode=redo
+                            volumeMounts:
+                              - name: workspace
+                                mountPath: /workspace
+                              - name: docker-config
+                                mountPath: /kaniko/.docker
+                        volumes:
+                          - name: workspace
+                            emptyDir: {}
+                          - name: docker-config
+                            secret:
+                              secretName: dockerhub-config
+                              items:
+                                - key: .dockerconfigjson
+                                  path: config.json
+                  EOF
+
+                  # ── Create frontend build job ─────────────────────────────
+                  cat <<EOF | kubectl apply -f -
+                  apiVersion: batch/v1
+                  kind: Job
+                  metadata:
+                    name: build-frontend-${SAFE_SHA}
+                    namespace: ci-system
+                    labels:
+                      app: kaniko-build
+                      component: frontend
+                      sha: "${SAFE_SHA}"
+                  spec:
+                    backoffLimit: 1
+                    activeDeadlineSeconds: 1800
+                    template:
+                      spec:
+                        restartPolicy: Never
+                        initContainers:
+                          - name: git-clone
+                            image: alpine/git:latest
+                            command:
+                              - sh
+                              - -c
+                              - |
+                                git clone --depth=1 --branch ${GIT_BRANCH} ${GIT_REPO} /workspace
+                                echo "Cloned SHA: \$(git -C /workspace rev-parse HEAD | head -c 12)"
+                            volumeMounts:
+                              - name: workspace
+                                mountPath: /workspace
+                        containers:
+                          - name: kaniko
+                            image: gcr.io/kaniko-project/executor:latest
+                            args:
+                              - --context=/workspace/${FRONTEND_CONTEXT}
+                              - --dockerfile=/workspace/${FRONTEND_DOCKERFILE}
+                              - --destination=${FRONTEND_IMAGE}:latest
+                              - --destination=${FRONTEND_IMAGE}:${SAFE_SHA}
+                              - --cache=true
+                              - --cache-ttl=24h
+                              - --compressed-caching=false
+                              - --snapshot-mode=redo
+                            volumeMounts:
+                              - name: workspace
+                                mountPath: /workspace
+                              - name: docker-config
+                                mountPath: /kaniko/.docker
+                        volumes:
+                          - name: workspace
+                            emptyDir: {}
+                          - name: docker-config
+                            secret:
+                              secretName: dockerhub-config
+                              items:
+                                - key: .dockerconfigjson
+                                  path: config.json
+                  EOF
+
+                  # ── Update last-built-sha in ConfigMap ───────────────────
+                  kubectl patch configmap build-config -n ci-system \
+                    --type merge \
+                    -p "{\"data\":{\"last-built-sha\":\"${SAFE_SHA}\",\"last-build-time\":\"${TIMESTAMP}\"}}"
+
+                  echo "==> Build jobs created for SHA ${SAFE_SHA} at ${TIMESTAMP}"

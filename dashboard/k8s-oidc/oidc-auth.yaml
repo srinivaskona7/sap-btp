@@ -1,0 +1,28 @@
+---
+# OpenIDConnect resource — registers Keycloak as OIDC provider with the API server
+# Uses Gardener's authentication.gardener.cloud/v1alpha1 CRD (native to Kyma BTP clusters)
+apiVersion: authentication.gardener.cloud/v1alpha1
+kind: OpenIDConnect
+metadata:
+  name: keycloak-kyma
+spec:
+  issuerURL: https://keycloak.c-8bd426f.kyma.ondemand.com/auth/realms/kyma
+  clientID: kubectl
+  usernameClaim: preferred_username
+  usernamePrefix: "-"
+  groupsClaim: groups
+  groupsPrefix: "-"
+---
+# ClusterRoleBinding — map Keycloak group 'cluster-admins' to cluster-admin
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: keycloak-cluster-admins
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+  - kind: Group
+    name: cluster-admins
+    apiGroup: rbac.authorization.k8s.io

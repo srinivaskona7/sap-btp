@@ -1,0 +1,83 @@
+# ── Global ────────────────────────────────────────────────────────────────────
+nameOverride: ""
+fullnameOverride: ""
+
+namespace: kyma-dashboard
+
+# ── Backend ──────────────────────────────────────────────────────────────────
+backend:
+  image:
+    repository: sriniv7654/kyma-dashboard-backend
+    tag: "11"
+    pullPolicy: IfNotPresent
+
+  replicaCount: 1
+
+  service:
+    type: ClusterIP
+    port: 8100
+
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: 500m
+      memory: 512Mi
+
+  env:
+    NODE_ENV: production
+    PORT: "8100"
+    LOG_LEVEL: info
+    SESSION_SECRET: "a-very-long-secret-key-that-is-at-least-32-characters"
+
+  # Path where kubeconfig is mounted in the container
+  kubeconfigMountPath: /etc/kubeconfig/config
+
+  # Set to true to grant cluster-admin privileges
+  clusterAdmin: true
+
+# ── Frontend ─────────────────────────────────────────────────────────────────
+frontend:
+  image:
+    repository: sriniv7654/kyma-dashboard-frontend
+    tag: "11"
+    pullPolicy: IfNotPresent
+
+  replicaCount: 1
+
+  service:
+    type: ClusterIP
+    port: 80
+
+  resources:
+    requests:
+      cpu: 50m
+      memory: 64Mi
+    limits:
+      cpu: 200m
+      memory: 128Mi
+
+# ── Kubeconfig Secret ────────────────────────────────────────────────────────
+kubeconfig:
+  secretName: kyma-kubeconfig
+  secretKey: config
+  value: ""
+
+# ── Ingress / API Rule ────────────────────────────────────────────────────────
+ingress:
+  enabled: false
+  className: istio
+  host: "kyma-dashboard.c-8bd426f.kyma.ondemand.com"
+  tls: false
+
+# Kyma API Rule
+apiRule:
+  enabled: true
+  host: "kyma-dashboard.c-9d0a141.kyma.ondemand.com"
+  gateway: kyma-system/kyma-gateway
+  noAuth: true
+
+# ── Autoscaling ───────────────────────────────────────────────────────────────
+autoscaling:
+  enabled: false

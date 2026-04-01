@@ -1,0 +1,31 @@
+version: '3.8'
+services:
+  backend:
+    build: .
+    ports:
+      - "8001:8001"
+      - "9464:9464"
+    environment:
+      - NODE_ENV=production
+      - KUBECONFIG=/app/generated/kubeconfig-token.yaml
+    volumes:
+      - ./generated:/app/generated:ro
+      - ~/.kube:/root/.kube:ro
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:latest
+    ports:
+      - "4318:4318"
+      - "8889:8889"
+    volumes:
+      - ./otel-collector.yaml:/etc/otelcol-contrib/config.yaml
+    restart: unless-stopped

@@ -1,0 +1,195 @@
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Regular.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Bold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Bold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Semibold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Semibold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Semibold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Semibold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6717ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-SemiboldDuplex.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-SemiboldDuplex-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Light.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Light.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Light-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Light-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Black.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Black.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Black-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Black-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-BoldItalic.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-BoldItalic.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-BoldItalic-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Condensed.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Condensed.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Condensed-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-CondensedBold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-CondensedBold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-CondensedBold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Italic.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Italic.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6718ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Italic-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6719ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72Mono-Regular.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6719ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72Mono-Regular-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6719ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72Mono-Bold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6719ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72Mono-Bold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:431
+[    6788ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/clusters:0
+[    6788ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/clusters:0
+[    6788ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/clusters:0
+[    6788ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/clusters:0
+[    8197ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1204
+[    8197ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1204
+[    8197ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1204
+[    8197ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1204
+[   39389ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin:0
+[   39389ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin:0
+[   39389ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin:0
+[   39389ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin:0
+[   39485ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:193
+[   39485ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:193
+[   39485ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:193
+[   39485ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:193
+[   41593ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1380
+[   41593ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1380
+[   41593ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1380
+[   41593ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1380
+[   41681ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/kube-public/configmaps/busola-config:0
+[   41694ms] [WARNING] Cannot load cluster params from the target cluster:  HttpError$1: configmaps "busola-config" not found
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38106)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async getConfigs (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:434)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:1359 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481
+[   41695ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   41695ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   41695ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   41695ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   41728ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   41728ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   41728ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   41728ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42401ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/kyma-system/configmaps/kyma-info:0
+[   42735ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42735ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42735ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42735ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42778ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42778ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42778ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42778ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42835ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42835ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42835ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42835ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42999ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   42999ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43000ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43000ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43052ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43052ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43052ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43052ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43097ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43097ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43097ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43097ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43243ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43243ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43243ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43243ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43423ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43423ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43423ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43423ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43577ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43577ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43577ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43577ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/overview:0
+[   43785ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:243
+[   43785ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:243
+[   43785ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:243
+[   43785ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:243
+[ 2399357ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2399357ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2399358ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2402446ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2402447ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2402447ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2409035ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2409040ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2409040ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2412726ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2412729ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2412730ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2416397ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2416397ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2416398ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2420109ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2420109ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2420111ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2424045ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2424047ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2424048ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2644999ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2645001ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2645002ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2647846ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2647847ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2647847ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2650959ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2650959ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2650960ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2654633ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2654634ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2654635ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2658415ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2658416ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2658417ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2662100ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2662102ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2662102ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2665889ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 2665890ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 2665892ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480

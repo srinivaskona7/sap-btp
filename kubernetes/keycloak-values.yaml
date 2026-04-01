@@ -1,0 +1,42 @@
+global:
+  security:
+    allowInsecureImages: true
+auth:
+  adminUser: admin
+  adminPassword: "admin-password-123"
+  managementUser: manager
+  managementPassword: "manager-password-123"
+
+# Keycloak settings
+image:
+  registry: public.ecr.aws
+  repository: bitnami/keycloak
+  tag: 26
+proxy: edge
+httpRelativePath: /auth/
+
+# Database settings
+postgresql:
+  enabled: true
+  image:
+    registry: public.ecr.aws
+    repository: bitnami/postgresql
+    tag: 17
+  auth:
+    database: keycloak
+    username: bn_keycloak
+    password: "keycloak-db-password"
+
+# Resources
+resources:
+  limits:
+    cpu: 1000m
+    memory: 1024Mi
+  requests:
+    cpu: 500m
+    memory: 512Mi
+
+# Service
+service:
+  type: ClusterIP
+  port: 80

@@ -1,0 +1,8 @@
+apiVersion: v2
+name: kyma-dashboard
+description: A Helm chart for Kyma Dashboard
+type: application
+version: 1.0.0
+appVersion: "5"
+maintainers:
+- name: srinivas

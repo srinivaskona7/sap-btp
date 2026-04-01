@@ -1,0 +1,22 @@
+apiVersion: gateway.kyma-project.io/v2
+kind: APIRule
+metadata:
+  name: kyma-manager
+  namespace: kyma-manager
+spec:
+  gateway: kyma-system/kyma-gateway
+  hosts:
+  - kyma-manager.c-8bd426f.kyma.ondemand.com
+  rules:
+  - methods: ["GET", "POST", "PUT", "DELETE", "PATCH"]
+    noAuth: true
+    path: /api/{**}
+    service:
+      name: kyma-manager-backend
+      port: 8100
+  - methods: ["GET", "POST", "PUT", "DELETE", "PATCH"]
+    noAuth: true
+    path: /{**}
+    service:
+      name: kyma-manager-frontend
+      port: 80

@@ -1,0 +1,49 @@
+# ==============================================================================
+# SAP BTP Kyma Cluster — Example Variable Values
+# ==============================================================================
+# Copy this file to ../config/terraform.tfvars and fill in your values:
+#   cp terraform.tfvars.example ../config/terraform.tfvars
+# ==============================================================================
+
+# --- BTP Account -----------------------------------------------------------
+globalaccount = "your-global-account-subdomain"    # e.g., "a1b2c3d4trial"
+subaccount_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"   # UUID of your existing subaccount
+
+# --- BTP Credentials (or set via env: BTP_USERNAME / BTP_PASSWORD) ----------
+btp_username = "your.email@example.com"
+btp_password = "your-password"
+
+# --- Kyma Cluster -----------------------------------------------------------
+cluster_name         = "my-kyma-cluster"
+kyma_plan            = "trial"          # "trial" | "aws" | "azure" | "gcp"
+kyma_region          = "us-east-1"      # AWS region (ignored for trial — BTP auto-assigns)
+kyma_machine_type    = "m5.xlarge"      # Worker node VM size (enterprise only)
+kyma_auto_scaler_min = 1
+kyma_auto_scaler_max = 1
+
+# --- Kyma Modules -----------------------------------------------------------
+# Default modules (always provisioned by KEB on every plan):
+#   api-gateway, istio, btp-operator
+#
+# Channels: "regular" (stable, few days behind fast) | "fast" (latest validated)
+# Trial plan: keep list small — only 1 worker node available.
+# Enterprise plans: enable all modules as needed.
+
+kyma_modules = [
+  # ── Always-on defaults (KEB provisions these on all plans) ───────────
+  { name = "api-gateway",  channel = "regular" },
+  { name = "istio",        channel = "regular" },
+  { name = "btp-operator", channel = "regular" },
+
+  # ── Lightweight extras — safe on trial (1 node) ──────────────────────
+  { name = "telemetry",    channel = "regular" },
+  { name = "keda",         channel = "regular" },
+
+  # ── Enterprise / multi-node modules — uncomment when not on trial ─────
+  # { name = "application-connector", channel = "regular" },
+  # { name = "eventing",              channel = "regular" },
+  # { name = "nats",                  channel = "regular" },   # eventing NATS backend
+  # { name = "serverless",            channel = "regular" },
+  # { name = "docker-registry",       channel = "regular" },
+  # { name = "cloud-manager",         channel = "regular" },   # enterprise only
+]

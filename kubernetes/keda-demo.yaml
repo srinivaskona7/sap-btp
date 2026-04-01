@@ -1,0 +1,17 @@
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: nginx-cron-scaledobject
+  namespace: default
+spec:
+  scaleTargetRef:
+    name: nginx-demo
+  minReplicaCount: 1
+  maxReplicaCount: 5
+  triggers:
+  - type: cron
+    metadata:
+      timezone: UTC
+      start: 0,15,30,45 * * * *   # Start scaling out at these minutes
+      end: 10,25,40,55 * * * *    # End the active window at these minutes
+      desiredReplicas: "3"

@@ -1,0 +1,948 @@
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Regular.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Bold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Bold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Semibold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Semibold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Semibold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Semibold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-SemiboldDuplex.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-SemiboldDuplex-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Light.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Light.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Light-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     683ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Light-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Black.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Black.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Black-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Black-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-BoldItalic.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-BoldItalic.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-BoldItalic-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Condensed.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Condensed.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Condensed-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-CondensedBold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-CondensedBold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-CondensedBold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Italic.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Italic.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72-Italic-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72Mono-Regular.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72Mono-Regular-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72Mono-Bold.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[     684ms] [ERROR] Loading the font 'https://cdn.jsdelivr.net/npm/@sap-theming/theming-base-content@11.29.3/content/Base/baseLib/baseTheme/fonts/72Mono-Bold-full.woff2' violates the following Content Security Policy directive: "font-src 'self' data:". The action has been blocked. @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    2604ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    2604ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    2604ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    2604ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    2641ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    2641ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    3077ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:243
+[    3077ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:243
+[    3077ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:243
+[    3077ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:243
+[    3206ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1204
+[    3206ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1204
+[    3207ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1204
+[    3207ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:1204
+[    3285ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/kube-public/configmaps/busola-config:0
+[    3302ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:238
+[    3303ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:238
+[    3303ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:238
+[    3303ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:238
+[    3310ms] [WARNING] Cannot load cluster params from the target cluster:  HttpError$1: configmaps "busola-config" not found
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38106)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async getConfigs (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:434)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:1359 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481
+[    4327ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:498
+[    4327ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:498
+[    4327ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:498
+[    4327ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:498
+[    4662ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    4662ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    4662ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    4662ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    6465ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    6465ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    6465ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    6465ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[    7259ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:498
+[    7259ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:498
+[    7259ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:498
+[    7259ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:498
+[ 1668619ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1668619ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668621ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668628ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1668629ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668629ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668654ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1668655ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668655ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668747ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1668748ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668748ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668845ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/metrics.k8s.io/v1beta1/namespaces/default/pods:0
+[ 1668846ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1668846ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1669709ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1669709ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1669710ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1670168ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1670169ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1670169ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1670386ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1670386ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1670386ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671816ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1671817ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671817ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671824ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1671824ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1671825ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671826ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671826ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671827ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671867ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1671868ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671868ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671952ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1671953ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1671953ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1672875ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1672877ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1672878ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1673037ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1673038ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1673039ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1673060ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1673062ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1673063ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1673074ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1673075ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1673075ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675009ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1675009ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675010ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675151ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1675152ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675152ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675182ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1675182ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675182ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675281ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1675282ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675282ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675283ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1675283ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675283ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675305ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/metrics.k8s.io/v1beta1/namespaces/default/pods:0
+[ 1675306ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675306ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675850ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1675851ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675851ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675856ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1675856ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675857ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675876ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1675876ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1675876ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1678882ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1678883ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1678884ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1678935ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1678936ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1678937ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1678975ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1678976ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1678976ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679142ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1679143ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679143ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679755ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1679755ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679756ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679757ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1679758ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679758ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679903ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1679903ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679903ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679905ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1679905ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679905ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679932ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1679932ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1679932ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1680045ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1680046ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1680046ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1680550ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/metrics.k8s.io/v1beta1/namespaces/default/pods:0
+[ 1680553ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1680555ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1681872ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1681874ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1681876ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1682607ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1682608ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1682609ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1682646ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1682646ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1682647ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1682856ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1682856ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1682857ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1683773ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1683774ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1683775ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1684090ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1684091ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1684092ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1684096ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1684097ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1684097ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1684807ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1684809ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1684809ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1685280ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1685280ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1685281ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1685282ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1685282ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1685282ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1685783ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1685785ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1685785ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1686339ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1686339ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1686339ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1686514ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1686514ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1686515ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1687445ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1687446ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1687446ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1687998ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1687998ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1687999ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1688484ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1688486ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1688487ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1690074ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1690075ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1690075ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1690194ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1690196ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1690198ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691124ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1691124ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691125ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691317ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1691318ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691318ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691411ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1691411ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691412ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691541ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1691542ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1691545ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691546ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691547ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691547ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691558ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1691559ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691560ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691759ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1691761ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1691763ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1692146ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1692147ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1692147ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1694579ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1694579ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1694580ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1694828ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1694831ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1694831ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695422ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1695423ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1695423ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695424ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695424ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695424ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695425ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1695426ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695426ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695427ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1695427ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1695428ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695428ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695428ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695428ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695428ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1695429ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1695429ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1696057ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1696057ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1696058ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1696095ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1696097ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1696097ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1699570ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[ 1699571ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[ 1699571ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[ 1699571ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[ 1903550ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1903551ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1903552ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1903553ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1903554ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1903554ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912880ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1912881ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1912882ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912883ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912883ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912884ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912891ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1912892ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912892ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912941ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1912942ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912943ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912943ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1912943ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912943ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912944ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1912945ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1912945ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1913698ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/nodes:0
+[ 1913699ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1913700ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1913739ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1913771ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1913773ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1913900ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1913901ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1913901ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1915402ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1915403ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1915403ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1915404ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1915404ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1915405ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1915905ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1915907ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1915907ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916140ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/metrics.k8s.io/v1beta1/namespaces/default/pods:0
+[ 1916141ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916142ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916272ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1916273ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916274ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916274ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1916275ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916275ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916275ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1916276ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1916276ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916276ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916278ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916278ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916278ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1916279ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916280ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916812ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1916814ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1916814ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919167ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1919168ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919169ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919453ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/nodes:0
+[ 1919454ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919454ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919577ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1919578ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919579ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919585ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1919586ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919586ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919816ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1919818ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919818ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919844ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1919845ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919845ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919846ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1919849ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1919849ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920148ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/metrics.k8s.io/v1beta1/namespaces/default/pods:0
+[ 1920149ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920151ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920455ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1920456ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920457ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920629ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1920629ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920629ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920630ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1920631ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920631ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920849ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1920850ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1920851ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1921172ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1921174ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1921175ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1921340ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1921341ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1921341ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1921359ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1921360ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1921361ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1922755ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1922755ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1922756ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1923534ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1923535ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1923537ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1923655ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1923657ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1923658ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925025ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1925026ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925027ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925235ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1925236ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925237ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925237ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1925238ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925238ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925238ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1925239ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925239ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925243ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1925244ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925244ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925253ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1925253ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925253ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925643ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1925644ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1925647ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1926125ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/metrics.k8s.io/v1beta1/namespaces/default/pods:0
+[ 1926126ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1926127ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1926478ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1926479ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1926479ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1927196ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1927197ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1927197ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1927320ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1927320ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1927321ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1928776ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1928778ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1928779ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1929469ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1929470ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1929471ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930418ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1930418ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930419ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930419ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1930420ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930420ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930526ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1930527ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930528ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930553ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1930553ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930554ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930638ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1930639ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930639ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930681ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1930681ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1930682ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1931076ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1931077ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1931078ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1931078ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1931079ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1931080ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1931172ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/metrics.k8s.io/v1beta1/namespaces/default/pods:0
+[ 1931173ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1931174ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1932540ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces:0
+[ 1932541ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1932542ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1933184ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/events:0
+[ 1933185ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1933185ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934390ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default:0
+[ 1934391ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934391ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934552ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/statefulsets:0
+[ 1934553ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934553ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934555ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/deployments:0
+[ 1934555ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934555ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934558ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/pods:0
+[ 1934558ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934558ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934645ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/apis/apps/v1/namespaces/default/daemonsets:0
+[ 1934645ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934645ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934661ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/services:0
+[ 1934662ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934662ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934838ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/limitranges:0
+[ 1934838ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://dashboard.kyma.cloud.sap/backend/api/v1/namespaces/default/resourcequotas:0
+[ 1934838ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934838ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934838ms] [WARNING] Failed to parse error response as JSON: SyntaxError: Unexpected token 'I', "Internal s"... is not valid JSON @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1934839ms] [WARNING] Failed to parse error response as text: TypeError: Failed to execute 'text' on 'Response': body stream already read
+    at throwHttpError (https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38263)
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:481:38931
+    at async https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:482:20905 @ https://dashboard.kyma.cloud.sap/assets/index-CJESzj95.js:480
+[ 1937114ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[ 1937114ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[ 1937115ms] [WARNING] Failed to decode downloaded font: https://dashboard.kyma.cloud.sap/assets/~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Bold-full.woff @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0
+[ 1937116ms] [WARNING] OTS parsing error: invalid sfntVersion: 1008807213 @ https://dashboard.kyma.cloud.sap/cluster/my-kyma-cluster-admin/namespaces/default:0

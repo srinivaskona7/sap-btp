@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTP Kyma Manager | Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+        body { font-family: 'Outfit', sans-serif; background-color: #020617; }
+        .glass { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .card-auth { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-auth:hover { transform: translateY(-5px); border-color: rgba(6, 182, 212, 0.4); box-shadow: 0 10px 40px -10px rgba(6, 182, 212, 0.2); }
+        .btn-primary { background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%); }
+        .btn-primary:hover { box-shadow: 0 0 20px rgba(6, 182, 212, 0.4); }
+        @keyframes drift { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        .bg-animate { background: linear-gradient(-45deg, #020617, #0f172a, #1e1b4b, #020617); background-size: 400% 400%; animation: drift 15s ease infinite; }
+    </style>
+</head>
+<body class="text-slate-200 min-h-screen flex items-center justify-center p-6 bg-animate overflow-x-hidden">
+    <div class="w-full max-w-5xl relative z-10">
+        <!-- Header -->
+        <div class="text-center mb-14">
+            <div class="inline-flex items-center justify-center w-24 h-24 rounded-3xl bg-gradient-to-br from-cyan-500 to-blue-600 shadow-[0_0_40px_rgba(6,182,212,0.5)] mb-8 transform rotate-12">
+                <i class="fa-solid fa-rocket text-white text-5xl"></i>
+            </div>
+            <h1 class="text-5xl font-bold text-white tracking-tight mb-4">BTP Kyma Manager</h1>
+            <p class="text-slate-400 text-xl">Infrastructure Lifecycle Management</p>
+        </div>
+
+        <!-- Step 1: Selection -->
+        <div id="step-selection" class="login-step grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- SSO Method -->
+            <div class="glass rounded-3xl p-10 card-auth flex flex-col items-center text-center">
+                <div class="w-20 h-20 rounded-2xl bg-cyan-500/10 flex items-center justify-center mb-8 border border-cyan-500/20">
+                    <i class="fa-solid fa-fingerprint text-cyan-400 text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Single Sign-On</h3>
+                <p class="text-slate-400 text-base mb-10 flex-grow leading-relaxed">Recommended. Secure login using your BTP identity provider.</p>
+                <button onclick="switchStep('step-sso')" class="w-full py-5 btn-primary text-white text-lg font-bold rounded-2xl transition-all flex items-center justify-center gap-3">
+                    Continue with SSO
+                </button>
+            </div>
+
+            <!-- Credentials Method -->
+            <div class="glass rounded-3xl p-10 card-auth flex flex-col items-center text-center">
+                <div class="w-20 h-20 rounded-2xl bg-amber-500/10 flex items-center justify-center mb-8 border border-amber-500/20">
+                    <i class="fa-solid fa-id-card text-amber-400 text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Credentials</h3>
+                <p class="text-slate-400 text-base mb-10 flex-grow leading-relaxed">Direct login using Email and Password (IAS / Global Account).</p>
+                <button onclick="switchStep('step-creds')" class="w-full py-5 bg-slate-800/80 hover:bg-slate-700 text-white text-lg font-bold rounded-2xl transition-all border border-slate-700 flex items-center justify-center gap-3">
+                    Manual Login
+                </button>
+            </div>
+
+            <!-- CLI / Token Method -->
+            <div class="glass rounded-3xl p-10 card-auth flex flex-col items-center text-center">
+                <div class="w-20 h-20 rounded-2xl bg-indigo-500/10 flex items-center justify-center mb-8 border border-indigo-500/20">
+                    <i class="fa-solid fa-terminal text-indigo-400 text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Local CLI</h3>
+                <p class="text-slate-400 text-base mb-10 flex-grow leading-relaxed">Authenticate via existing `btp login` session or CI/CD tokens.</p>
+                <button onclick="checkStatus()" class="w-full py-5 bg-indigo-900/40 hover:bg-indigo-900/60 text-indigo-100 text-lg font-bold rounded-2xl transition-all border border-indigo-500/30 flex items-center justify-center gap-3">
+                    Verify CLI Status
+                </button>
+            </div>
+        </div>
+
+        <!-- Step 2A: SSO View -->
+        <div id="step-sso" class="login-step hidden glass rounded-3xl p-12 max-w-2xl mx-auto">
+            <button onclick="switchStep('step-selection')" class="text-slate-500 hover:text-white transition-colors mb-10 flex items-center gap-2 text-base">
+                <i class="fa-solid fa-arrow-left"></i> Back to methods
+            </button>
+            <div class="flex flex-col items-center text-center">
+                <div class="w-24 h-24 rounded-2xl bg-cyan-500/10 flex items-center justify-center mb-8 border border-cyan-500/20">
+                    <i class="fa-solid fa-fingerprint text-cyan-400 text-5xl"></i>
+                </div>
+                <h2 class="text-4xl font-bold text-white mb-5">SSO Authentication</h2>
+                <p class="text-slate-400 text-lg mb-10 leading-relaxed">Login via terminal-based browser redirect. Once you finish login in the new tab, this page will automatically refresh.</p>
+                <button onclick="handleSsoLogin()" id="ssoBtn" class="w-full py-6 btn-primary text-white text-xl font-bold rounded-2xl transition-all flex items-center justify-center gap-4">
+                    <i class="fa-solid fa-external-link"></i> Launch SSO Login
+                </button>
+            </div>
+        </div>
+
+        <!-- Step 2B: Credentials View -->
+        <div id="step-creds" class="login-step hidden glass rounded-3xl p-12 max-w-2xl mx-auto">
+            <button onclick="switchStep('step-selection')" class="text-slate-500 hover:text-white transition-colors mb-10 flex items-center gap-2 text-base">
+                <i class="fa-solid fa-arrow-left"></i> Back to methods
+            </button>
+            <div class="flex flex-col items-center">
+                <h2 class="text-4xl font-bold text-white mb-10 text-center">Manual Login</h2>
+                <div class="w-full space-y-7">
+                    <div class="space-y-3">
+                        <label class="text-sm font-bold text-slate-500 uppercase tracking-widest pl-1">BTP User (Email)</label>
+                        <input type="email" id="user" placeholder="user@example.com" class="w-full bg-slate-900/50 border border-slate-800 rounded-2xl p-5 text-lg text-white focus:outline-none focus:border-cyan-500 transition-all">
+                    </div>
+                    <div class="space-y-3">
+                        <label class="text-sm font-bold text-slate-500 uppercase tracking-widest pl-1">Password</label>
+                        <input type="password" id="pass" placeholder="••••••••" class="w-full bg-slate-900/50 border border-slate-800 rounded-2xl p-5 text-lg text-white focus:outline-none focus:border-cyan-500 transition-all">
+                    </div>
+                    <button onclick="handleCredentialLogin()" id="credBtn" class="w-full py-6 bg-amber-600 hover:bg-amber-500 text-white text-xl font-bold rounded-2xl transition-all flex items-center justify-center gap-4 shadow-lg shadow-amber-900/20">
+                        <i class="fa-solid fa-key text-lg"></i> Authenticate
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Global Status Display -->
+        <div class="mt-14 text-center">
+            <div id="statusInfo" class="hidden mb-8">
+                <div class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-sm animate-pulse">
+                    <i class="fa-solid fa-spinner animate-spin text-lg"></i>
+                    <span id="statusText">Processing...</span>
+                </div>
+            </div>
+            
+            <p class="text-[11px] text-slate-600 font-mono tracking-widest uppercase">Powered by SAP BTP CLI Infrastructure</p>
+        </div>
+    </div>
+
+    <script>
+        function showToast(msg, type='info') {
+            const toast = document.createElement('div');
+            toast.className = `fixed bottom-8 right-8 px-6 py-3 rounded-xl glass shadow-2xl z-50 border transition-all transform translate-y-20 opacity-0 flex items-center gap-3`;
+            const icon = type === 'error' ? 'fa-circle-xmark' : (type === 'warning' ? 'fa-triangle-exclamation' : 'fa-circle-info');
+            const color = type === 'error' ? 'text-red-400' : (type === 'warning' ? 'text-yellow-400' : 'text-cyan-400');
+            toast.style.borderColor = type === 'error' ? 'rgba(248, 113, 113, 0.4)' : (type === 'warning' ? 'rgba(251, 191, 36, 0.4)' : 'rgba(34, 211, 238, 0.4)');
+            toast.innerHTML = `<i class="fa-solid ${icon} ${color}"></i><span class="text-sm font-medium text-white">${msg}</span>`;
+            document.body.appendChild(toast);
+            setTimeout(() => { toast.classList.remove('translate-y-20', 'opacity-0'); }, 100);
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                setTimeout(() => toast.remove(), 500);
+            }, 5000);
+        }
+
+        // --- State Management ---
+        function switchStep(stepId) {
+            document.querySelectorAll('.login-step').forEach(s => s.classList.add('hidden'));
+            document.getElementById(stepId).classList.remove('hidden');
+        }
+
+        async function handleSsoLogin() {
+            const btn = document.getElementById('ssoBtn');
+            const status = document.getElementById('statusInfo');
+            const statusText = document.getElementById('statusText');
+            const original = btn.innerHTML;
+            
+            btn.disabled = true;
+            btn.classList.add('opacity-50', 'cursor-not-allowed');
+            status.classList.remove('hidden');
+            statusText.innerText = 'Requesting SSO URL...';
+            
+            try {
+                const r = await fetch('/api/btp-login');
+                if (!r.ok) { throw new Error('Server returned ' + r.status + '. Is the backend running?'); }
+                const ct = r.headers.get('content-type') || '';
+                if (!ct.includes('json')) { throw new Error('Backend not available (non-JSON response)'); }
+                const d = await r.json();
+                
+                if (d.url) {
+                    const win = window.open(d.url, '_blank');
+                    if (!win || win.closed || typeof win.closed == 'undefined') {
+                        showToast('Pop-up blocked! Click the notification button to open manually.', 'warning');
+                        btn.innerHTML = '<i class="fa-solid fa-external-link"></i> Click to Open SSO';
+                        btn.onclick = () => window.open(d.url, '_blank');
+                        btn.disabled = false;
+                        btn.classList.remove('opacity-50', 'cursor-not-allowed');
+                    } else {
+                        showToast('SSO login page opened in new tab.', 'info');
+                        btn.innerHTML = '<i class="fa-solid fa-clock"></i> Waiting for SSO...';
+                        statusText.innerText = 'Waiting for background authentication...';
+                    }
+                } else if (d.authenticated) {
+                    showToast('Already authenticated! Launching...', 'info');
+                    window.location.href = '/dashboard';
+                } else {
+                    showToast('Error: ' + (d.error || 'Check BTP CLI installation'), 'error');
+                    status.classList.add('hidden');
+                    btn.disabled = false;
+                    btn.classList.remove('opacity-50', 'cursor-not-allowed');
+                }
+            } catch(e) {
+                showToast('Network error: ' + e.message, 'error');
+                status.classList.add('hidden');
+                btn.disabled = false;
+                btn.classList.remove('opacity-50', 'cursor-not-allowed');
+            }
+        }
+
+        async function handleCredentialLogin() {
+            const user = document.getElementById('user').value;
+            const pass = document.getElementById('pass').value;
+            const btn = document.getElementById('credBtn');
+            const status = document.getElementById('statusInfo');
+            const statusText = document.getElementById('statusText');
+
+            if (!user || !pass) {
+                showToast('Please enter both Email and Password.', 'warning');
+                return;
+            }
+
+            btn.disabled = true;
+            status.classList.remove('hidden');
+            statusText.innerText = 'Authenticating with credentials...';
+
+            try {
+                const r = await fetch('/api/btp-login-credentials', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({user, pass})
+                });
+                if (!r.ok) {
+                    const txt = await r.text();
+                    throw new Error('Server returned ' + r.status + ': ' + (txt || 'Unknown error'));
+                }
+                const ct = r.headers.get('content-type') || '';
+                if (!ct.includes('json')) {
+                    throw new Error('Server did not return JSON (got ' + ct + '). Is the backend running?');
+                }
+                const d = await r.json();
+                if (d.success) {
+                    showToast('Login successful!', 'info');
+                    window.location.href = '/dashboard';
+                } else {
+                    showToast('Failed: ' + (d.error || 'Invalid credentials'), 'error');
+                    status.classList.add('hidden');
+                    btn.disabled = false;
+                }
+            } catch(e) {
+                showToast(e.message, 'error');
+                status.classList.add('hidden');
+                btn.disabled = false;
+            }
+        }
+
+        async function checkStatus() {
+            const status = document.getElementById('statusInfo');
+            const statusText = document.getElementById('statusText');
+            status.classList.remove('hidden');
+            statusText.innerText = 'Verifying CLI status...';
+
+            try {
+                const r = await fetch('/api/btp-status');
+                if (!r.ok || !(r.headers.get('content-type')||'').includes('json')) { throw new Error('Backend not reachable'); }
+                const d = await r.json();
+                if (d.authenticated) {
+                    showToast('Authentication confirmed!', 'info');
+                    setTimeout(() => window.location.href = '/dashboard', 800);
+                } else {
+                    showToast('No active session found. Please login.', 'warning');
+                    status.classList.add('hidden');
+                }
+            } catch(e) {
+                showToast('Status check failed.', 'error');
+                status.classList.add('hidden');
+            }
+        }
+        
+        // Auto-check status every 6 seconds if we are waiting
+        setInterval(async () => {
+            try {
+                const r = await fetch('/api/btp-status');
+                if (!r.ok) return;
+                const ct = r.headers.get('content-type') || '';
+                if (!ct.includes('json')) return;
+                const d = await r.json();
+                if (d.authenticated) window.location.href = '/dashboard';
+            } catch(e) {}
+        }, 6000);
+    </script>
+</body>
+</html>

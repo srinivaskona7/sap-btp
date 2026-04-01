@@ -1,0 +1,4 @@
+# Claude local settings (contain machine-specific paths)
+settings.local.json
+# Keep in version control:
+# CLAUDE.md, settings.json, agents/, memory/, commands/

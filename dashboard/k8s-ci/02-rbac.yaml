@@ -1,0 +1,36 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: ci-builder
+  namespace: ci-system
+---
+# ClusterRole: read/patch ConfigMaps + create/delete Jobs within ci-system
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: ci-builder
+  namespace: ci-system
+rules:
+  - apiGroups: [""]
+    resources: [configmaps]
+    verbs: [get, list, patch, update]
+  - apiGroups: [batch]
+    resources: [jobs]
+    verbs: [get, list, create, delete, watch]
+  - apiGroups: [""]
+    resources: [pods, pods/log]
+    verbs: [get, list, watch]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: ci-builder
+  namespace: ci-system
+subjects:
+  - kind: ServiceAccount
+    name: ci-builder
+    namespace: ci-system
+roleRef:
+  kind: Role
+  name: ci-builder
+  apiGroup: rbac.authorization.k8s.io

@@ -1,0 +1,48 @@
+# ==============================================================================
+# SAP BTP Kyma Cluster — Variable Values
+# ==============================================================================
+# WARNING: This file contains sensitive credentials.
+#          Do NOT commit this file to version control.
+#          Add "terraform.tfvars" to your .gitignore file.
+# ==============================================================================
+
+# --- BTP Account -----------------------------------------------------------
+globalaccount = "cdb4b400trial-ga"
+subaccount_id = "999e6462-92ed-4c12-85e6-9227e19129db"
+
+# --- BTP Credentials -------------------------------------------------------
+btp_username = "konasrinivas787@gmail.com"
+btp_password = "Synycs@143"
+
+# --- Kyma Cluster (Trial — minimal resources) -------------------------------
+cluster_name         = "my-kyma-cluster"
+kyma_plan            = "trial"
+# kyma_region is NOT set for Trial — BTP auto-assigns "US East (VA) / us-east-1"
+kyma_auto_scaler_min = 1
+kyma_auto_scaler_max = 1
+
+# --- Kyma Modules -----------------------------------------------------------
+# Default modules (KEB enables these on every plan):
+#   api-gateway, istio, btp-operator
+#
+# Lightweight extras safe on a single trial node:
+#   telemetry, keda
+#
+# Uncomment enterprise/multi-node modules below when upgrading the plan.
+kyma_modules = [
+  # ── Always-on defaults ────────────────────────────────────────────────
+  { name = "api-gateway",  channel = "regular" },
+  { name = "istio",        channel = "regular" },
+  { name = "btp-operator", channel = "regular" },
+
+  # ── Lightweight, safe on trial ────────────────────────────────────────
+  { name = "telemetry",    channel = "regular" },
+  { name = "keda",         channel = "regular" },
+
+  # ── Multi-node / enterprise only — uncomment when ready ───────────────
+  { name = "application-connector", channel = "regular" },
+  { name = "eventing",              channel = "regular" },
+  { name = "nats",                  channel = "regular" },
+  { name = "serverless",            channel = "regular" },
+  { name = "docker-registry",       channel = "regular" },
+]

@@ -1,0 +1,18 @@
+[  396379ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  402482ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  402621ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  462613ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  522611ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  582610ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  642611ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  702610ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  762612ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  822613ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288

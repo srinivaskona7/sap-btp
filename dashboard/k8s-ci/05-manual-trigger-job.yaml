@@ -1,0 +1,65 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Manual trigger Job — run `make trigger` to force a build now
+# regardless of whether the SHA changed
+# ─────────────────────────────────────────────────────────────────────────────
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: build-manual-trigger
+  namespace: ci-system
+  labels:
+    app: kaniko-build
+    trigger: manual
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 3600
+  template:
+    spec:
+      restartPolicy: Never
+      initContainers:
+        - name: git-clone
+          image: alpine/git:latest
+          command:
+            - sh
+            - -c
+            - |
+              echo "==> Cloning repo..."
+              git clone --depth=1 --branch "$GIT_BRANCH" "$GIT_REPO" /workspace
+              SHA=$(git -C /workspace rev-parse HEAD | head -c 12)
+              echo "$SHA" > /workspace/.build-sha
+              echo "==> Cloned SHA: $SHA"
+          envFrom:
+            - configMapRef:
+                name: build-config
+          volumeMounts:
+            - name: workspace
+              mountPath: /workspace
+      containers:
+        # Backend build
+        - name: build-backend
+          image: gcr.io/kaniko-project/executor:latest
+          envFrom:
+            - configMapRef:
+                name: build-config
+          args:
+            - --context=/workspace/$(BACKEND_CONTEXT)
+            - --dockerfile=/workspace/$(BACKEND_DOCKERFILE)
+            - --destination=$(BACKEND_IMAGE):latest
+            - --destination=$(BACKEND_IMAGE):manual
+            - --cache=true
+            - --cache-ttl=24h
+            - --snapshot-mode=redo
+          volumeMounts:
+            - name: workspace
+              mountPath: /workspace
+            - name: docker-config
+              mountPath: /kaniko/.docker
+      volumes:
+        - name: workspace
+          emptyDir: {}
+        - name: docker-config
+          secret:
+            secretName: dockerhub-config
+            items:
+              - key: .dockerconfigjson
+                path: config.json

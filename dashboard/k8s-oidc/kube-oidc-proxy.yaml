@@ -1,0 +1,115 @@
+---
+# ServiceAccount for kube-oidc-proxy
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: kube-oidc-proxy
+  namespace: oidc-proxy
+---
+# ClusterRole — proxy needs to impersonate users/groups
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: kube-oidc-proxy
+rules:
+  - apiGroups: [""]
+    resources: ["users", "groups", "serviceaccounts"]
+    verbs: ["impersonate"]
+  - apiGroups: ["authentication.k8s.io"]
+    resources: ["userextras"]
+    verbs: ["impersonate"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: kube-oidc-proxy
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: kube-oidc-proxy
+subjects:
+  - kind: ServiceAccount
+    name: kube-oidc-proxy
+    namespace: oidc-proxy
+---
+# Deployment
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kube-oidc-proxy
+  namespace: oidc-proxy
+  labels:
+    app: kube-oidc-proxy
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: kube-oidc-proxy
+  template:
+    metadata:
+      labels:
+        app: kube-oidc-proxy
+    spec:
+      serviceAccountName: kube-oidc-proxy
+      containers:
+        - name: kube-oidc-proxy
+          image: quay.io/jetstack/kube-oidc-proxy:v0.3.0
+          command: ["/kube-oidc-proxy"]
+          args:
+            - --secure-port=8443
+            - --tls-cert-file=/tls/tls.crt
+            - --tls-private-key-file=/tls/tls.key
+            - --oidc-issuer-url=https://keycloak.c-8bd426f.kyma.ondemand.com/auth/realms/kyma
+            - --oidc-client-id=kubectl
+            - --oidc-username-claim=preferred_username
+            - --oidc-groups-claim=groups
+          ports:
+            - containerPort: 8443
+              name: https
+          volumeMounts:
+            - name: tls
+              mountPath: /tls
+              readOnly: true
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 200m
+              memory: 128Mi
+      volumes:
+        - name: tls
+          secret:
+            secretName: kube-oidc-proxy-tls
+---
+# Service
+apiVersion: v1
+kind: Service
+metadata:
+  name: kube-oidc-proxy
+  namespace: oidc-proxy
+spec:
+  selector:
+    app: kube-oidc-proxy
+  ports:
+    - name: https
+      port: 443
+      targetPort: 8443
+---
+# APIRule to expose proxy externally
+apiVersion: gateway.kyma-project.io/v2
+kind: APIRule
+metadata:
+  name: kube-oidc-proxy
+  namespace: oidc-proxy
+spec:
+  gateway: kyma-system/kyma-gateway
+  hosts:
+    - kube-oidc-proxy.c-8bd426f.kyma.ondemand.com
+  rules:
+    - methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"]
+      noAuth: true
+      path: /{**}
+      service:
+        name: kube-oidc-proxy
+        port: 443

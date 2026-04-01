@@ -1,0 +1,53 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: php-apache-keda
+  namespace: default
+spec:
+  selector:
+    matchLabels:
+      run: php-apache-keda
+  template:
+    metadata:
+      labels:
+        run: php-apache-keda
+    spec:
+      containers:
+      - name: php-apache-keda
+        image: registry.k8s.io/hpa-example
+        ports:
+        - containerPort: 80
+        resources:
+          limits:
+            cpu: 500m
+          requests:
+            cpu: 200m
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: php-apache-keda
+  namespace: default
+  labels:
+    run: php-apache-keda
+spec:
+  ports:
+  - port: 80
+  selector:
+    run: php-apache-keda
+---
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: cpu-scaledobject
+  namespace: default
+spec:
+  scaleTargetRef:
+    name: php-apache-keda
+  minReplicaCount: 1
+  maxReplicaCount: 10
+  triggers:
+  - type: cpu
+    metricType: Utilization
+    metadata:
+      value: "50"

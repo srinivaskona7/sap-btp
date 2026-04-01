@@ -1,0 +1,61 @@
+const f = (url: string) => fetch(url).then(r => r.json());
+
+export const api = {
+  clusterStatus: () => f('/api/cluster-status'),
+  namespaceOverview: (ns: string) => f(`/api/namespace-overview?namespace=${ns}`),
+  namespaces: () => f('/api/namespaces'),
+  nodes: () => f('/api/nodes'),
+  pods: (ns: string) => f(`/api/pods?namespace=${ns}`),
+  deployments: (ns: string) => f(`/api/deployments?namespace=${ns}`),
+  statefulsets: (ns: string) => f(`/api/statefulsets?namespace=${ns}`),
+  daemonsets: (ns: string) => f(`/api/daemonsets?namespace=${ns}`),
+  replicasets: (ns: string) => f(`/api/replicasets?namespace=${ns}`),
+  jobs: (ns: string) => f(`/api/jobs?namespace=${ns}`),
+  cronjobs: (ns: string) => f(`/api/cronjobs?namespace=${ns}`),
+  services: (ns: string) => f(`/api/services?namespace=${ns}`),
+  ingresses: (ns: string) => f(`/api/ingresses?namespace=${ns}`),
+  networkpolicies: (ns: string) => f(`/api/networkpolicies?namespace=${ns}`),
+  configmaps: (ns: string) => f(`/api/configmaps?namespace=${ns}`),
+  secrets: (ns: string) => f(`/api/secrets?namespace=${ns}`),
+  serviceaccounts: (ns: string) => f(`/api/serviceaccounts?namespace=${ns}`),
+  resourcequotas: (ns: string) => f(`/api/resourcequotas?namespace=${ns}`),
+  limitranges: (ns: string) => f(`/api/limitranges?namespace=${ns}`),
+  hpa: (ns: string) => f(`/api/horizontalpodautoscalers?namespace=${ns}`),
+  pvcs: (ns: string) => f(`/api/pvcs?namespace=${ns}`),
+  pvs: () => f('/api/pvs'),
+  clusterroles: () => f('/api/clusterroles'),
+  clusterrolebindings: () => f('/api/clusterrolebindings'),
+  podLogs: (ns: string, pod: string, container?: string, lines = 200) =>
+    f(`/api/pod-logs?namespace=${ns}&pod=${pod}&container=${container || ''}&lines=${lines}`),
+  events: (ns: string) => f(`/api/events?namespace=${ns}`),
+  helmCharts: () => f('/api/helm-charts'),
+  helmReleases: (ns: string) => f(`/api/helm-releases?namespace=${ns}`),
+  istioVs: (ns: string) => f(`/api/istio-virtualservices?namespace=${ns}`),
+  istioDr: (ns: string) => f(`/api/istio-destinationrules?namespace=${ns}`),
+  istioPa: (ns: string) => f(`/api/istio-peerauthentications?namespace=${ns}`),
+  istioAp: (ns: string) => f(`/api/istio-authorizationpolicies?namespace=${ns}`),
+  kymaApiRules: (ns: string) => f(`/api/kyma-apirules?namespace=${ns}`),
+  kymaSubscriptions: (ns: string) => f(`/api/kyma-subscriptions?namespace=${ns}`),
+  kymaFunctions: (ns: string) => f(`/api/kyma-functions?namespace=${ns}`),
+  kubeconfigInfo: () => f('/api/kubeconfig-info'),
+  authStatus: () => f('/auth/status'),
+  health: () => f('/health'),
+  execute: (command: string) =>
+    fetch('/api/execute', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ command }),
+    }).then(r => r.json()),
+  execPod: (namespace: string, pod: string, container: string, command: string) =>
+    fetch('/api/exec-pod', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ namespace, pod, container, command }),
+    }).then(r => r.json()),
+  login: (username: string, password: string) =>
+    fetch('/auth/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ username, password }),
+    }).then(r => r.json()),
+};

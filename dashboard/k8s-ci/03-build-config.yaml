@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: build-config
+  namespace: ci-system
+data:
+  # ── Git settings ──────────────────────────────────────────────────────────
+  GIT_REPO: "https://github.com/srinivas/btp-terraform.git"   # UPDATE this
+  GIT_BRANCH: "main"
+
+  # ── Docker images ─────────────────────────────────────────────────────────
+  BACKEND_IMAGE:  "sriniv7654/kyma-dashboard-backend"
+  FRONTEND_IMAGE: "sriniv7654/kyma-dashboard-frontend"
+
+  # ── Build paths (relative to repo root) ──────────────────────────────────
+  BACKEND_CONTEXT:    "dashboard"
+  BACKEND_DOCKERFILE: "dashboard/backend/Dockerfile"
+  FRONTEND_CONTEXT:   "dashboard/frontend"
+  FRONTEND_DOCKERFILE: "dashboard/frontend/Dockerfile"
+
+  # ── State tracking (updated automatically by the git-poller) ─────────────
+  last-built-sha: "none"
+  last-build-time: "never"

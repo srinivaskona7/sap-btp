@@ -1,0 +1,34 @@
+# ── Terraform ────────────────────────────────────────────────────
+*.tfstate
+*.tfstate.*
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ── Secrets / Credentials ───────────────────────────────────────
+config/terraform.tfvars
+*.auto.tfvars
+
+# ── Generated Artifacts (kubeconfigs, tokens, etc.) ─────────────
+generated/*
+!generated/.gitkeep
+!generated/*.example
+
+# ── Kubeconfigs (anywhere in repo) ───────────────────────────────
+kubeconfig*.yaml
+kubeconfig*.yml
+*.kubeconfig
+kubectl-*-grant.yaml
+
+# ── OS / Editor ─────────────────────────────────────────────────
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

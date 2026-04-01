@@ -1,0 +1,43 @@
+# ── Node ─────────────────────────────────────────────────────────────────────
+node_modules/
+*/node_modules/
+dist/
+*/dist/
+*.log
+npm-debug.log*
+
+# ── Build artifacts ───────────────────────────────────────────────────────────
+*.tgz
+*.tar.gz
+
+# ── Screenshots / test artifacts (not source) ────────────────────────────────
+*.png
+*.jpg
+*.jpeg
+!frontend/src/**/*.png
+!frontend/src/**/*.jpg
+!frontend/public/**/*.png
+
+# ── Playwright ────────────────────────────────────────────────────────────────
+.playwright-mcp/
+test-results/
+playwright-report/
+
+# ── Kubeconfigs / secrets ─────────────────────────────────────────────────────
+kubeconfig*.yaml
+kubeconfig*.yml
+*.kubeconfig
+k8s-ci/01-dockerhub-secret.yaml   # never commit real secret
+
+# ── Env ───────────────────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

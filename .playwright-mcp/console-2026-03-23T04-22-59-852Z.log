@@ -1,0 +1,168 @@
+[     107ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[     505ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[     540ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8001/favicon.ico:0
+[   60497ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  120497ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  180497ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  240497ms] [ERROR] BTP status check failed TypeError: Cannot set properties of null (setting 'textContent')
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3279:75) @ http://127.0.0.1:8001/dashboard:3288
+[  293930ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  295495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  300496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  300496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  300497ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  305496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  310496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  315496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  320495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  325496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  330495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  335495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  340495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  345495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  350496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  355495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  360496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  360496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  360496ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  365495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  370496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  375494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  380495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  385495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  390495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  395494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  400495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  405496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  410496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  415496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  420495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  420495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  420495ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  425494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  430495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  435495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  440495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  445495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  450495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  455496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  460496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  465495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  470494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  475494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  480494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  480494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  480494ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  485494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  490494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  495494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  500494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  505494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  510494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  515494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  520494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  525494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  530494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  535494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  540495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  540495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  540495ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  545494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  550494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  555494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  560494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  565494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  570494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  575494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  580494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  585494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  590494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  595494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  600495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  600495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  600495ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  605495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  610494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  615494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  620494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  625494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  630494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  635494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  640494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  645493ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  650494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  655494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  660494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  660495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  660495ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  665494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  670494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  675494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  680494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  685494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  690494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  695494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  700494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  705494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  710494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  715494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  720494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  720495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  720495ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  725494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  730494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  735494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  740494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  745494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  750494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  755494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  760494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  765494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  770494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  775494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  780494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  780494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  780494ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  785494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  790494ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  795495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  800496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  805495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  810495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  815495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  820496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  825496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  830496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  835496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  840497ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  840498ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/btp-status:0
+[  840498ms] [ERROR] BTP status check failed TypeError: Failed to fetch
+    at safeFetchJson (http://127.0.0.1:8001/dashboard:2060:29)
+    at updateBtpStatus (http://127.0.0.1:8001/dashboard:3271:33) @ http://127.0.0.1:8001/dashboard:3288
+[  845496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  850496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  855496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  860495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
+[  865496ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8001/api/cluster-status:0
